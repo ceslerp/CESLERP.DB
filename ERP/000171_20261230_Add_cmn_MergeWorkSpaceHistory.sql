@@ -20,6 +20,7 @@ BEGIN
         [EmployeeId] [uniqueidentifier] NOT NULL,
         [WorkSpaceId] [uniqueidentifier] NOT NULL,
         [EffectiveDate] [datetime] NOT NULL CONSTRAINT [DF_cmn_MergeWorkSpaceHistory_EffectiveDate] DEFAULT (getdate()),
+        [CreatedUserId] [uniqueidentifier] NOT NULL CONSTRAINT [DF_cmn_MergeWorkSpaceHistory_CreatedUserId] DEFAULT ('00000000-0000-0000-0000-000000000000'),
         [IsActive] [bit] NOT NULL CONSTRAINT [DF_cmn_MergeWorkSpaceHistory_IsActive] DEFAULT ((1)),
         CONSTRAINT [PK_cmn_MergeWorkSpaceHistory] PRIMARY KEY CLUSTERED
         (
